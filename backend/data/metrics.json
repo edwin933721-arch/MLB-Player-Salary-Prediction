@@ -16,10 +16,10 @@
     "active_model_label": "WAR Ensemble (v2, 32 feats)",
     "baseline_model_label": "Nominal Ensemble",
     "rf": {
-      "n_estimators": 300,
-      "max_depth": 18,
-      "min_samples_split": 4,
-      "min_samples_leaf": 2,
+      "n_estimators": 100,
+      "max_depth": 12,
+      "min_samples_split": 8,
+      "min_samples_leaf": 5,
       "max_features": 0.55
     },
     "xgb": {
@@ -170,33 +170,33 @@
     },
     {
       "model": "WAR RF (v2, 32 feats)",
-      "mae_usd": 1462866.0,
-      "rmse_usd": 3205347.0,
-      "r2": 0.7935,
-      "log_mae": 0.2628,
+      "mae_usd": 1503170.0,
+      "rmse_usd": 3252548.0,
+      "r2": 0.7874,
+      "log_mae": 0.2655,
       "log_rmse": 0.4663,
       "log_r2": 0.8423,
-      "dollar_bias_usd": 616740.0
+      "dollar_bias_usd": 694427.0
     },
     {
       "model": "WAR XGBoost (v2, 32 feats)",
-      "mae_usd": 1430408.0,
-      "rmse_usd": 3008888.0,
-      "r2": 0.8181,
-      "log_mae": 0.2783,
+      "mae_usd": 1431371.0,
+      "rmse_usd": 3019414.0,
+      "r2": 0.8168,
+      "log_mae": 0.2782,
       "log_rmse": 0.4584,
       "log_r2": 0.8476,
-      "dollar_bias_usd": 355285.0
+      "dollar_bias_usd": 366465.0
     },
     {
       "model": "WAR Ensemble (v2, 32 feats)",
-      "mae_usd": 1425136.0,
-      "rmse_usd": 3070189.0,
-      "r2": 0.8106,
-      "log_mae": 0.2659,
-      "log_rmse": 0.4581,
-      "log_r2": 0.8478,
-      "dollar_bias_usd": 486013.0
+      "mae_usd": 1439369.0,
+      "rmse_usd": 3096126.0,
+      "r2": 0.8074,
+      "log_mae": 0.2666,
+      "log_rmse": 0.4573,
+      "log_r2": 0.8483,
+      "dollar_bias_usd": 530446.0
     }
   ],
   "robustness": {
@@ -204,307 +204,307 @@
       {
         "group": "<$1M",
         "observations": 203,
-        "mae_m": 0.138,
-        "rmse_m": 0.257,
-        "log_rmse": 0.224,
-        "bias_m": -0.116
+        "mae_m": 0.135,
+        "rmse_m": 0.252,
+        "log_rmse": 0.221,
+        "bias_m": -0.11
       },
       {
         "group": "$1\u20135M",
         "observations": 128,
-        "mae_m": 1.096,
-        "rmse_m": 2.198,
-        "log_rmse": 0.568,
-        "bias_m": -0.505
+        "mae_m": 1.076,
+        "rmse_m": 2.112,
+        "log_rmse": 0.564,
+        "bias_m": -0.466
       },
       {
         "group": "$5\u201310M",
         "observations": 56,
-        "mae_m": 2.184,
-        "rmse_m": 3.061,
-        "log_rmse": 0.588,
-        "bias_m": 0.192
+        "mae_m": 2.197,
+        "rmse_m": 3.068,
+        "log_rmse": 0.598,
+        "bias_m": 0.222
       },
       {
         "group": "$10\u201320M",
         "observations": 43,
-        "mae_m": 3.974,
-        "rmse_m": 5.344,
-        "log_rmse": 0.658,
-        "bias_m": 2.662
+        "mae_m": 4.026,
+        "rmse_m": 5.373,
+        "log_rmse": 0.651,
+        "bias_m": 2.768
       },
       {
         "group": "$20M+",
         "observations": 28,
-        "mae_m": 6.828,
-        "rmse_m": 8.308,
-        "log_rmse": 0.49,
-        "bias_m": 6.626
+        "mae_m": 7.065,
+        "rmse_m": 8.532,
+        "log_rmse": 0.499,
+        "bias_m": 6.913
       }
     ],
     "Experience": [
       {
         "group": "0\u20132 Seasons",
         "observations": 133,
-        "mae_m": 0.429,
-        "rmse_m": 1.885,
-        "log_rmse": 0.37,
-        "bias_m": 0.21
+        "mae_m": 0.434,
+        "rmse_m": 1.898,
+        "log_rmse": 0.372,
+        "bias_m": 0.226
       },
       {
         "group": "3\u20135 Seasons",
         "observations": 153,
-        "mae_m": 0.676,
-        "rmse_m": 1.904,
-        "log_rmse": 0.404,
-        "bias_m": 0.237
+        "mae_m": 0.683,
+        "rmse_m": 1.922,
+        "log_rmse": 0.408,
+        "bias_m": 0.257
       },
       {
         "group": "6+ Seasons",
         "observations": 172,
-        "mae_m": 2.862,
-        "rmse_m": 4.373,
-        "log_rmse": 0.555,
-        "bias_m": 0.921
+        "mae_m": 2.89,
+        "rmse_m": 4.411,
+        "log_rmse": 0.55,
+        "bias_m": 1.008
       }
     ],
     "Pitching Role": [
       {
         "group": "Reliever",
         "observations": 248,
-        "mae_m": 0.687,
-        "rmse_m": 1.558,
-        "log_rmse": 0.318,
-        "bias_m": 0.156
+        "mae_m": 0.684,
+        "rmse_m": 1.556,
+        "log_rmse": 0.316,
+        "bias_m": 0.181
       },
       {
         "group": "Starter",
         "observations": 170,
-        "mae_m": 2.393,
-        "rmse_m": 4.187,
+        "mae_m": 2.437,
+        "rmse_m": 4.245,
         "log_rmse": 0.491,
-        "bias_m": 0.835
+        "bias_m": 0.908
       },
       {
         "group": "Unknown Previous Role",
         "observations": 40,
         "mae_m": 1.886,
-        "rmse_m": 4.285,
-        "log_rmse": 0.866,
-        "bias_m": 1.049
+        "rmse_m": 4.26,
+        "log_rmse": 0.867,
+        "bias_m": 1.093
       }
     ],
     "Salary History": [
       {
         "group": "Available",
         "observations": 366,
-        "mae_m": 1.675,
-        "rmse_m": 3.285,
-        "log_rmse": 0.454,
-        "bias_m": 0.517
+        "mae_m": 1.691,
+        "rmse_m": 3.316,
+        "log_rmse": 0.452,
+        "bias_m": 0.572
       },
       {
         "group": "Missing",
         "observations": 92,
-        "mae_m": 0.432,
+        "mae_m": 0.437,
         "rmse_m": 1.997,
-        "log_rmse": 0.475,
-        "bias_m": 0.363
+        "log_rmse": 0.478,
+        "bias_m": 0.364
       }
     ]
   },
   "feature_importances": [
     {
       "feature": "last_log_salary",
-      "rf_importance": 0.5061,
+      "rf_importance": 0.54,
       "xgb_importance": 0.4152,
-      "avg_importance": 0.4606
+      "avg_importance": 0.4776
     },
     {
       "feature": "career_WAR",
-      "rf_importance": 0.163,
+      "rf_importance": 0.148,
       "xgb_importance": 0.0964,
-      "avg_importance": 0.1297
+      "avg_importance": 0.1222
     },
     {
       "feature": "prior_seasons",
-      "rf_importance": 0.116,
+      "rf_importance": 0.1348,
       "xgb_importance": 0.102,
-      "avg_importance": 0.109
+      "avg_importance": 0.1184
     },
     {
       "feature": "year",
-      "rf_importance": 0.034,
+      "rf_importance": 0.0324,
       "xgb_importance": 0.0332,
-      "avg_importance": 0.0336
+      "avg_importance": 0.0328
     },
     {
       "feature": "war_3yr_sum",
-      "rf_importance": 0.0344,
+      "rf_importance": 0.0241,
       "xgb_importance": 0.0291,
-      "avg_importance": 0.0317
-    },
-    {
-      "feature": "war_3yr_avg",
-      "rf_importance": 0.0232,
-      "xgb_importance": 0.024,
-      "avg_importance": 0.0236
+      "avg_importance": 0.0266
     },
     {
       "feature": "has_previous_salary",
-      "rf_importance": 0.0035,
+      "rf_importance": 0.0032,
       "xgb_importance": 0.0418,
-      "avg_importance": 0.0226
+      "avg_importance": 0.0225
+    },
+    {
+      "feature": "war_3yr_avg",
+      "rf_importance": 0.0199,
+      "xgb_importance": 0.024,
+      "avg_importance": 0.0219
     },
     {
       "feature": "prev_starting_ratio",
-      "rf_importance": 0.0077,
+      "rf_importance": 0.01,
       "xgb_importance": 0.0318,
-      "avg_importance": 0.0197
+      "avg_importance": 0.0209
     },
     {
       "feature": "age",
-      "rf_importance": 0.019,
+      "rf_importance": 0.0189,
       "xgb_importance": 0.0184,
-      "avg_importance": 0.0187
+      "avg_importance": 0.0186
     },
     {
       "feature": "prev_SV",
-      "rf_importance": 0.0044,
+      "rf_importance": 0.0037,
       "xgb_importance": 0.0249,
-      "avg_importance": 0.0146
+      "avg_importance": 0.0143
     },
     {
       "feature": "years_since_last_salary",
-      "rf_importance": 0.0043,
+      "rf_importance": 0.0032,
       "xgb_importance": 0.0244,
-      "avg_importance": 0.0144
+      "avg_importance": 0.0138
     },
     {
       "feature": "prev_WAR",
-      "rf_importance": 0.0101,
+      "rf_importance": 0.0098,
       "xgb_importance": 0.0153,
-      "avg_importance": 0.0127
+      "avg_importance": 0.0126
     },
     {
       "feature": "prev_GS",
-      "rf_importance": 0.004,
+      "rf_importance": 0.0028,
       "xgb_importance": 0.0167,
-      "avg_importance": 0.0103
+      "avg_importance": 0.0098
     },
     {
       "feature": "prev_WHIP",
-      "rf_importance": 0.0079,
+      "rf_importance": 0.0065,
       "xgb_importance": 0.0098,
-      "avg_importance": 0.0089
-    },
-    {
-      "feature": "prev_ip_true",
-      "rf_importance": 0.0071,
-      "xgb_importance": 0.0101,
-      "avg_importance": 0.0086
-    },
-    {
-      "feature": "prev_K9",
-      "rf_importance": 0.0082,
-      "xgb_importance": 0.009,
-      "avg_importance": 0.0086
+      "avg_importance": 0.0081
     },
     {
       "feature": "has_prior_season",
       "rf_importance": 0.0003,
       "xgb_importance": 0.0158,
-      "avg_importance": 0.0081
+      "avg_importance": 0.008
+    },
+    {
+      "feature": "prev_K9",
+      "rf_importance": 0.0063,
+      "xgb_importance": 0.009,
+      "avg_importance": 0.0077
+    },
+    {
+      "feature": "prev_ip_true",
+      "rf_importance": 0.005,
+      "xgb_importance": 0.0101,
+      "avg_importance": 0.0075
     },
     {
       "feature": "prev_GF",
-      "rf_importance": 0.0039,
+      "rf_importance": 0.0036,
       "xgb_importance": 0.0094,
-      "avg_importance": 0.0066
-    },
-    {
-      "feature": "prev_G",
-      "rf_importance": 0.005,
-      "xgb_importance": 0.007,
-      "avg_importance": 0.006
+      "avg_importance": 0.0065
     },
     {
       "feature": "has_previous_year",
-      "rf_importance": 0.0007,
+      "rf_importance": 0.0004,
       "xgb_importance": 0.0107,
-      "avg_importance": 0.0057
-    },
-    {
-      "feature": "war_trend",
-      "rf_importance": 0.0063,
-      "xgb_importance": 0.0052,
-      "avg_importance": 0.0057
-    },
-    {
-      "feature": "prev_ERA",
-      "rf_importance": 0.0056,
-      "xgb_importance": 0.0057,
       "avg_importance": 0.0056
     },
     {
-      "feature": "prev_W",
-      "rf_importance": 0.004,
-      "xgb_importance": 0.0067,
-      "avg_importance": 0.0053
+      "feature": "prev_G",
+      "rf_importance": 0.0034,
+      "xgb_importance": 0.007,
+      "avg_importance": 0.0052
     },
     {
-      "feature": "prev_HR9",
-      "rf_importance": 0.0046,
-      "xgb_importance": 0.005,
-      "avg_importance": 0.0048
+      "feature": "prev_W",
+      "rf_importance": 0.0031,
+      "xgb_importance": 0.0067,
+      "avg_importance": 0.0049
+    },
+    {
+      "feature": "war_trend",
+      "rf_importance": 0.0042,
+      "xgb_importance": 0.0052,
+      "avg_importance": 0.0047
+    },
+    {
+      "feature": "prev_ERA",
+      "rf_importance": 0.0036,
+      "xgb_importance": 0.0057,
+      "avg_importance": 0.0046
     },
     {
       "feature": "prev_L",
-      "rf_importance": 0.0033,
+      "rf_importance": 0.0024,
       "xgb_importance": 0.0057,
-      "avg_importance": 0.0045
+      "avg_importance": 0.0041
+    },
+    {
+      "feature": "prev_HR9",
+      "rf_importance": 0.003,
+      "xgb_importance": 0.005,
+      "avg_importance": 0.004
     },
     {
       "feature": "prev_BB9",
-      "rf_importance": 0.0046,
+      "rf_importance": 0.0028,
       "xgb_importance": 0.0043,
-      "avg_importance": 0.0044
-    },
-    {
-      "feature": "prev_WP",
-      "rf_importance": 0.0027,
-      "xgb_importance": 0.0038,
-      "avg_importance": 0.0033
-    },
-    {
-      "feature": "prev_HBP",
-      "rf_importance": 0.0025,
-      "xgb_importance": 0.0038,
-      "avg_importance": 0.0032
-    },
-    {
-      "feature": "prev_IBB",
-      "rf_importance": 0.0021,
-      "xgb_importance": 0.0037,
-      "avg_importance": 0.0029
+      "avg_importance": 0.0035
     },
     {
       "feature": "prev_CG",
-      "rf_importance": 0.0007,
+      "rf_importance": 0.0002,
       "xgb_importance": 0.0052,
-      "avg_importance": 0.0029
+      "avg_importance": 0.0027
+    },
+    {
+      "feature": "prev_HBP",
+      "rf_importance": 0.0014,
+      "xgb_importance": 0.0038,
+      "avg_importance": 0.0026
+    },
+    {
+      "feature": "prev_WP",
+      "rf_importance": 0.0014,
+      "xgb_importance": 0.0038,
+      "avg_importance": 0.0026
+    },
+    {
+      "feature": "prev_IBB",
+      "rf_importance": 0.0013,
+      "xgb_importance": 0.0037,
+      "avg_importance": 0.0025
     },
     {
       "feature": "prev_BK",
-      "rf_importance": 0.0007,
+      "rf_importance": 0.0004,
       "xgb_importance": 0.0032,
-      "avg_importance": 0.0019
+      "avg_importance": 0.0018
     },
     {
       "feature": "prev_SHO",
-      "rf_importance": 0.0003,
+      "rf_importance": 0.0001,
       "xgb_importance": 0.0029,
-      "avg_importance": 0.0016
+      "avg_importance": 0.0015
     }
   ],
   "market_values": {
